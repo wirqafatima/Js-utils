@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="datadisplay">
+        <p><strong>Email shown:</strong> <span id="emailDisplay"></span></p>
+  <p><strong>Password shown:</strong> <span id="passwordDisplay"></span></p>
+</div>
+    <div class="login-container">
+        <div class="login-header">
+            <h2>Welcome Back</h2>
+            <p>Please sign in to your account</p>
+        </div>
+
+         <form id="loginForm">
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Email address" required>
+                <div class="error-message" id="emailError">Please enter a valid email address</div>
+            </div> 
+
+            <div class="form-group">
+                <input type="password" id="password" placeholder="Password" required>
+                <div class="password-error-message" id="passwordError">password should be 6 characters</div>
+            </div>
+               <button type="submit" class="login-btn" id="loginBtn">Sign In</button>
+            <a href="#" class="forgot-password">Forgot your password?</a>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
